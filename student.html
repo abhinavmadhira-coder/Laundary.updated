@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Portal</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>
+</head>
+<body>
+  <header class="banner">
+    <h1>👕 Student Laundry Portal</h1>
+  </header>
+
+  <main>
+    <section id="schedule">
+      <h2>Drop-off Schedule</h2>
+      <ul>
+        <li>Monday: 8 AM – 10 AM</li>
+        <li>Wednesday: 8 AM – 10 AM</li>
+        <li>Friday: 8 AM – 10 AM</li>
+      </ul>
+    </section>
+
+    <section id="tracking">
+      <h2>Track Your Laundry</h2>
+      <input type="text" id="studentName" placeholder="Enter your name">
+      <input type="text" id="laundryId" placeholder="Enter laundry ID">
+      <button onclick="trackLaundry()">Track</button>
+      <div id="trackResult"></div>
+    </section>
+  </main>
+</body>
+</html>
